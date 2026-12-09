@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Book Paradise</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef3fa;
+    color: #18365c;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(to right, #102d50, #285586);
+    color: #ffffff;
+    padding: 25px;
+    height: auto;
+}
+
+header h1 {
+    font-size: 34px;
+    text-decoration: none;
+}
+
+nav {
+    background-color: #102d50;
+    padding: 18px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9fc5ed;
+    text-decoration: underline;
+}
+
+.hero {
+    background-image: linear-gradient(
+        rgba(16,45,80,0.85),
+        rgba(40,85,134,0.85)
+    ), url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    font-style: italic;
+}
+
+button {
+    background-color: #183f6a;
+    color: white;
+    padding: 12px 25px;
+    border: 2px solid #183f6a;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #102d50;
+}
+
+h2 {
+    color: #183f6a;
+    font-size: 27px;
+}
+
+.container {
+    padding: 30px 20px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.category {
+    background-color: #d7e5f4;
+    width: 180px;
+    padding: 25px;
+    margin: 5px;
+    border: 2px solid #9bb9da;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.books {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.book {
+    background-color: #ffffff;
+    width: 220px;
+    padding: 20px;
+    margin: 5px;
+    border: 2px solid #c4d5e8;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px #bdcfe3;
+    transition: 0.3s;
+}
+
+.book:hover {
+    transform: translateY(-7px);
+}
+
+.book img {
+    width: 140px;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid #9bb9da;
+    border-radius: 6px;
+}
+
+.book h3 {
+    color: #183f6a;
+    font-size: 19px;
+}
+
+.price {
+    font-weight: bold;
+    color: #285586;
+}
+
+.offer {
+    background: linear-gradient(to right, #183f6a, #527eae);
+    color: white;
+    padding: 30px;
+    margin: 25px;
+    border-radius: 12px;
+}
+
+.offer h2 {
+    color: white;
+}
+
+.about {
+    background-color: #d7e5f4;
+    padding: 30px;
+    margin: 25px;
+    border: 2px solid #9bb9da;
+    border-radius: 12px;
+}
+
+.features {
+    background-color: white;
+    padding: 25px;
+    margin: 25px;
+    border-radius: 12px;
+}
+
+.features li {
+    text-align: left;
+    margin: 12px auto;
+    max-width: 450px;
+}
+
+.contact {
+    padding: 30px;
+}
+
+input, textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border: 2px solid #799cbe;
+    border-radius: 6px;
+}
+
+footer {
+    background-color: #102d50;
+    color: white;
+    padding: 25px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .books {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .book {
+        width: 85%;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BOOK PARADISE</h1>
+    <p>Your Gateway to Knowledge and Imagination</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#books">Books</a>
+    <a href="#design">Design</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Discover Your Next Favourite Book</h2>
+    <p>Explore New Ideas. Experience New Stories.</p>
+    <a href="#books">
+        <button>Explore Books</button>
+    </a>
+</section>
+
+<section class="container" id="categories">
+    <h2>OUR CATEGORIES</h2>
+
+    <div class="categories">
+        <div class="category">Fiction</div>
+        <div class="category">Technology</div>
+        <div class="category">Science</div>
+        <div class="category">History</div>
+    </div>
+</section>
+
+<section class="container" id="books">
+    <h2>FEATURED BOOKS</h2>
+
+    <div class="books">
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/10521270-M.jpg" alt="Wings of Fire">
+            <h3>Wings of Fire</h3>
+            <p>A.P.J. Abdul Kalam</p>
+            <p class="price">₹250</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/12547191-M.jpg" alt="The Alchemist">
+            <h3>The Alchemist</h3>
+            <p>Paulo Coelho</p>
+            <p class="price">₹300</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/8228691-M.jpg" alt="Harry Potter">
+            <h3>Harry Potter</h3>
+            <p>J.K. Rowling</p>
+            <p class="price">₹400</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/11153232-M.jpg" alt="Think and Grow Rich">
+            <h3>Think and Grow Rich</h3>
+            <p>Napoleon Hill</p>
+            <p class="price">₹280</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="offer">
+    <h2>SPECIAL BOOK OFFER</h2>
+    <p>Enjoy up to 20% OFF on Selected Books!</p>
+    <button>Explore Offers</button>
+</section>
+
+<section class="features" id="design">
+    <h2>UI AND UX DESIGN PRINCIPLES</h2>
+    <p>Our bookstore follows simple and effective design principles.</p>
+
+    <ul>
+        <li>Simple and attractive user interface.</li>
+        <li>Easy navigation and user experience.</li>
+        <li>Clear typography and readable text.</li>
+        <li>Consistent colour combinations.</li>
+        <li>Mobile-friendly responsive layout.</li>
+    </ul>
+
+    <h2>COLOUR THEORY</h2>
+    <p>
+        Blue represents trust, confidence and reliability.
+        Our website uses different blue shades to create
+        a consistent and professional appearance.
+    </p>
+
+    <h2>TYPOGRAPHY</h2>
+    <p>
+        Arial font is used for clear and readable text.
+        Different font sizes and bold headings
+        improve the visual hierarchy.
+    </p>
+
+    <h2>DESIGN PROCESS</h2>
+    <ol>
+        <li>Understand user needs.</li>
+        <li>Create a wireframe.</li>
+        <li>Develop a prototype.</li>
+        <li>Test the website design.</li>
+    </ol>
+
+    <h2>ACCESSIBILITY</h2>
+    <p>
+        Clear text, image alternative descriptions,
+        readable colours and responsive layouts
+        make the website easier to use.
+    </p>
+</section>
+
+<section class="about" id="about">
+    <h2>ABOUT BOOK PARADISE</h2>
+    <p>
+        Book Paradise is an online bookstore dedicated
+        to bringing knowledge and imagination closer
+        to readers. Discover your favourite books
+        at affordable prices.
+    </p>
+    <h3>Read More. Dream More. Discover More.</h3>
+</section>
+
+<section class="contact" id="contact">
+    <h2>CONTACT US</h2>
+
+    <form>
+        <input type="text" placeholder="Enter Your Name" required>
+        <br><br>
+
+        <input type="email" placeholder="Enter Your Email" required>
+        <br><br>
+
+        <textarea placeholder="Write Your Message"></textarea>
+        <br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <h3>BOOK PARADISE</h3>
+    <p>Knowledge Begins With a Book.</p>
+    <p>© 2026 Book Paradise | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
